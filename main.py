@@ -38,3 +38,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision note: re-read the overslept excuse and kept the twist as-is,
+# since the punchline lands harder when the alibi sounds almost reasonable.
